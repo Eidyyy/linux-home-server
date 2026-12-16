@@ -1,0 +1,13 @@
+# /etc/systemd/system/healthchecks-ping.timer
+# Executa healthchecks-ping.service (curl -K /etc/homesrv/healthchecks.curl) a cada 5 minutos.
+
+[Unit]
+Description=Dead Man's Switch ping to Healthchecks.io every 5 minutes
+
+[Timer]
+OnBootSec=2m
+OnUnitActiveSec=5m
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

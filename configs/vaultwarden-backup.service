@@ -1,0 +1,8 @@
+# /etc/systemd/system/vaultwarden-backup.service
+
+[Unit]
+Description=Encrypted daily backup for Vaultwarden
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/vaultwarden-backup.sh
