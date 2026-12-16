@@ -1,0 +1,29 @@
+# Secrets & environment variables
+.env
+*.env
+!*.env.example
+config.py
+!config.example.py
+credentials.json
+oauth_credentials.json
+token.json
+*.key
+*.pem
+*.enc
+*.tar.gz.enc
+*.curl
+*.sqlite3
+*.sqlite3-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
